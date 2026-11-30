@@ -1,0 +1,105 @@
+REGISTRO DE UTILIZAÇÃO DE INTELIGÊNCIA ARTIFICIAL
+
+Projeto: Revista Digital Interdisciplinar 2026
+
+Ferramenta utilizada: ChatGPT
+
+Disciplina: Gestão de Sistemas Operacionais I (GSO I)
+
+PROMPT CONSOLIDADO
+
+Analise os arquivos, trabalhos, pesquisas, atividades e materiais de aula disponibilizados referentes à disciplina de Gestão de Sistemas Operacionais I, juntamente com o Plano de Curso 1177 do Centro Paula Souza, correspondente à primeira série do curso Técnico em Informática.
+
+Reúna e organize os principais conteúdos estudados durante o ano letivo, desenvolvendo um material destinado à produção de uma revista digital interdisciplinar.
+
+Aborde os seguintes conteúdos:
+
+- Conceitos, funções e tipos de sistemas operacionais;
+- PowerShell, comandos, scripts e automação de tarefas;
+- CMD e seus principais comandos;
+- Gerenciamento de arquivos, pastas e diretórios;
+- BIOS, UEFI, GPT e MBR;
+- Instalação e configuração do Windows 11;
+- Virtualização e Oracle VirtualBox;
+- Ferramentas de gerenciamento, manutenção e segurança;
+- Backup local e na nuvem;
+- Inteligência artificial generativa, aplicações profissionais e Teste de Turing.
+
+Utilize uma linguagem clara, objetiva e adequada aos estudantes do primeiro ano do curso Técnico em Informática. Organize o conteúdo em tópicos, apresentando definições, explicações, exemplos de aplicações práticas, conclusão e referências bibliográficas.
+
+Considere os materiais produzidos pelos demais integrantes da equipe como referência para a estrutura e o nível de aprofundamento do conteúdo.
+
+Por fim, disponibilize o material em um documento Word ou PDF e apresente separadamente o texto completo para posterior diagramação no Canva.
+
+FINALIDADE DA UTILIZAÇÃO
+
+A inteligência artificial foi utilizada como ferramenta de auxílio na análise dos materiais, identificação dos conteúdos estudados, organização das informações, produção textual e elaboração do documento destinado à revista digital.
+
+OBSERVAÇÃO
+
+O prompt apresentado é uma versão consolidada e reformulada das solicitações realizadas durante o desenvolvimento do projeto, preservando seus objetivos e instruções originais.
+
+---------------------------------------
+
+DISCIPLINA: PROJETOS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (PTIC)
+
+PROMPT RECONSTRUÍDO
+
+Desenvolva um material sobre os principais conteúdos estudados na disciplina de Projetos de Tecnologia da Informação e Comunicação durante o ano letivo de 2026, considerando os materiais de aula e o Plano de Curso 1177 do Centro Paula Souza.
+
+Aborde os seguintes assuntos:
+
+- Conceitos e objetivos de PTIC;
+- Fundamentos da informática;
+- Extensões de arquivos;
+- Atalhos de teclado;
+- Pensamento computacional e seus quatro pilares;
+- Inteligência artificial tradicional e generativa;
+- Aplicações práticas da inteligência artificial;
+- Elaboração de prompts, comandos e instruções.
+
+Apresente definições e exemplos práticos, utilizando uma linguagem simples, objetiva e adequada à produção de uma revista digital interdisciplinar. Inclua as referências utilizadas.
+
+----------------------------------------
+
+DISCIPLINA: MODELAGEM DE BANCO DE DADOS (MBD)
+
+PROMPT RECONSTRUÍDO
+
+Elabore um relatório sobre os principais conceitos de Modelagem de Banco de Dados, utilizando como referência os materiais de apoio disponibilizados durante as aulas.
+
+Explique o conceito e a importância dos bancos de dados, abordando entidades, atributos, relacionamentos e cardinalidades (1:1, 1:N e N:N).
+
+Apresente exemplos práticos e explique a representação gráfica das informações por meio do Diagrama Entidade-Relacionamento (DER), utilizando a notação de Chen.
+
+Organize o relatório em introdução, desenvolvimento, conclusão e referências bibliográficas, utilizando uma linguagem objetiva e adequada ao primeiro ano do curso Técnico em Informática.
+
+--------------------------------------
+
+DISCIPLINA: PROGRAMAÇÃO DE COMPUTADORES (PC)
+
+PROMPT RECONSTRUÍDO
+
+Com base nos materiais de aula disponibilizados pelo professor, desenvolva uma pesquisa sobre os principais conteúdos estudados durante o primeiro ano do curso Técnico em Informática na disciplina de Programação de Computadores.
+
+Aborde os seguintes assuntos:
+
+- Fundamentos da programação;
+- Linguagem C#;
+- Ambientes de desenvolvimento integrado (IDE);
+- Variáveis, tipos de dados e sintaxe;
+- Estruturas condicionais;
+- Operadores lógicos;
+- Estruturas de repetição;
+- Estrutura Switch;
+- Vetores (Arrays);
+- Programação orientada a objetos;
+- Classes, objetos, métodos e propriedades.
+
+Apresente explicações, exemplos de códigos em C# e aplicações práticas dos conceitos estudados. Organize o material em tópicos, utilizando uma linguagem clara e objetiva, incluindo conclusão e referências bibliográficas.
+
+----------------------------------------
+
+OBSERVAÇÃO GERAL
+
+Os prompts consolidados representam a reformulação das solicitações realizadas durante o desenvolvimento do projeto. Os prompts reconstruídos foram elaborados posteriormente com base nos conteúdos dos trabalhos produzidos, não correspondendo necessariamente às instruções originais utilizadas pelos demais integrantes.
